@@ -1,0 +1,26 @@
+.area {
+  padding: 40px;
+  text-align: center;
+}
+
+.area h3 {
+  font-size: 32px;
+  color: #ff1a1a;
+  border-bottom: 3px solid #ff1a1a;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.area .produtos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.titulo-marca {
+  margin-top: 30px;
+  font-size: 18px;
+  color: #aaa;
+}
